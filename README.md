@@ -45,7 +45,15 @@ Deux parties : des **writeups** de rooms (démarche complète) et des **fiches t
 - [Domination du domaine — DCSync, Golden & Silver Ticket](techniques/ad/Domain-Dominance.md)
 
 ### Web
+- [Méthodologie — Web Pentest (recon + checklist)](techniques/web/00-Methodologie-Web-Pentest.md)
+- [SQL Injection](techniques/web/SQL-Injection.md)
+- [File Inclusion — LFI / RFI](techniques/web/File-Inclusion.md)
+- [File Upload — Webshell & bypass](techniques/web/File-Upload.md)
+- [Attaques d'authentification](techniques/web/Authentication-Attacks.md)
+- [Broken Access Control & IDOR](techniques/web/Access-Control-IDOR.md)
 - [Command injection](techniques/web/Command-Injection.md)
+- [Cross-Site Scripting (XSS)](techniques/web/XSS.md)
+- [Server-Side Request Forgery (SSRF)](techniques/web/SSRF.md)
 
 ## Approche
 
