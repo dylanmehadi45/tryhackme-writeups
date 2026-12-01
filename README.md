@@ -37,6 +37,13 @@ Deux parties : des **writeups** de rooms (démarche complète) et des **fiches t
 - [SeBackupPrivilege](techniques/windows/SeBackupPrivilege.md)
 - [SeTakeOwnership](techniques/windows/SeTakeOwnership.md)
 
+### Active Directory
+- [Méthodologie — AD Pentest (la kill chain)](techniques/ad/00-Methodologie-AD-Pentest.md)
+- [Énumération Active Directory](techniques/ad/AD-Enumeration.md)
+- [Kerberos — AS-REP Roasting & Kerberoasting](techniques/ad/Kerberos-Roasting.md)
+- [Mouvement latéral & Pass-the-Hash](techniques/ad/Lateral-Movement-PtH.md)
+- [Domination du domaine — DCSync, Golden & Silver Ticket](techniques/ad/Domain-Dominance.md)
+
 ### Web
 - [Command injection](techniques/web/Command-Injection.md)
 
